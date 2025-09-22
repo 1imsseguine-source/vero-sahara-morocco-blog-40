@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Tour Planner - Vero Sahara Morocco</title>
+    <meta name="description" content="Plan your perfect custom Morocco tour with our interactive planner. Get a personalized itinerary based on your interests, duration, and travel style.">
+    <meta name="keywords" content="morocco tour planner, custom morocco itinerary, personalized morocco tour, plan my trip to morocco">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="site-title">Vero Sahara Morocco Blog</a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tours.html">Tours</a></li>
+                        <li><a href="planner.html" class="active">Planner</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="container site-container">
+        <main class="main-content">
+            <section class="page-content">
+                <h1>Interactive Morocco Tour Planner</h1>
+                <p>Tell us your travel preferences, and we'll generate a personalized tour suggestion just for you! Let our AI-powered guide craft the beginning of your next great adventure in Morocco.</p>
+
+                <div class="planner-form-container">
+                    <form id="planner-form" aria-live="polite">
+                        <div class="form-group">
+                            <label for="days">How many days is your trip?</label>
+                            <input type="number" id="days" name="days" min="3" max="21" value="7" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="style">What's your travel style?</label>
+                            <select id="style" name="style" required aria-required="true">
+                                <option value="adventure">Adventure & Outdoors</option>
+                                <option value="culture">Culture & History</option>
+                                <option value="relaxation">Relaxation & Luxury</option>
+                                <option value="foodie">Food & Culinary</option>
+                                <option value="family">Family Friendly</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="interests">What are your key interests?</label>
+                            <input type="text" id="interests" name="interests" placeholder="e.g., Sahara desert, hiking, souks, cooking classes" required aria-required="true">
+                        </div>
+                        <button type="submit" id="plan-trip-btn" class="btn">Plan My Trip</button>
+                    </form>
+                </div>
+
+                <div id="loader" class="hidden" role="status">
+                    <div class="spinner"></div>
+                    <p>Crafting your perfect Moroccan adventure...</p>
+                </div>
+
+                <div id="planner-result" class="article-content hidden">
+                    <!-- AI-generated itinerary will be injected here -->
+                </div>
+
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>Latest Morocco Tours</h3>
+                <ul>
+                    <li><a href="https://verosaharamorocco.com/7-day-trip-imperial-cities-morocco-via-sahara-desert/" target="_blank" rel="noopener noreferrer">7-Day Imperial Cities & Sahara</a></li>
+                    <li><a href="https://verosaharamorocco.com/5-day-tour-marrakech-fes-via-sahara-desert/" target="_blank" rel="noopener noreferrer">5-Day Marrakech to Fes</a></li>
+                    <li><a href="https://verosaharamorocco.com/13-day-tour-to-casablanca-via-desert/" target="_blank" rel="noopener noreferrer">13-Day Grand Morocco Tour</a></li>
+                    <li><a href="https://verosaharamorocco.com/morocco-day-tours/" target="_blank" rel="noopener noreferrer">Morocco Day Tours</a></li>
+                </ul>
+            </div>
+            <div class="widget promo-widget">
+                <h3>Explore the Magic</h3>
+                <p>Explore the magic of Morocco with our expert-guided tours. Book your adventure on VeroSaharaMorocco.com today!</p>
+                <a href="https://verosaharamorocco.com/" target="_blank" rel="noopener noreferrer" class="btn">Book Now</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="tours.html">Tours</a>|
+                <a href="about.html">About</a>|
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2025 Vero Sahara Morocco – All rights reserved</p>
+        </div>
+    </footer>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
